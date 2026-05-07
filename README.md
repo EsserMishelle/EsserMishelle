@@ -24,8 +24,8 @@ Interactive Tableau project analyzing multi-year retail sales performance, profi
 
 ### Project Resources
 - **GitHub README:** [Elevate Commerce Sales & Profitability Analysis](https://github.com/EsserMishelle/sales-profitability-analysis/blob/main/README.md)
-- **Dataset:** [`Retail_Sales_Data`](Retail_Sales_Data.xlsx)
-- **Data Dictionary:** [`Retail_Sales_Data_Dictionary`](Retail_Sales_Data_Dictionary.xlsx)
+- **Dataset:** [`Retail_Sales_Data`](https://github.com/EsserMishelle/sales-profitability-analysis/blob/main/Retail_Sales_Data.xlsx)
+- **Data Dictionary:** [`Retail_Sales_Data_Dictionary`](https://github.com/EsserMishelle/sales-profitability-analysis/blob/main/Retail_Sales_Data_Dictionary.xlsx)
 - **Tableau Workbook:** [`Elevate_Commerce_Sales_Profitability_Analysis`](https://github.com/EsserMishelle/sales-profitability-analysis/blob/main/Elevate_Commerce_Sales_Profitability_Analysis.twbx)
 ---
 
